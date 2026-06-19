@@ -1,0 +1,35 @@
+# Credentials - NEVER commit this
+.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Test outputs - generated on each run, not source code
+reports/
+screenshots/
+logs/
+allure-results/
+allure-report/
+allure-history/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
